@@ -1,9 +1,9 @@
 dependencies:
 - name: k8s-monitoring
   repository: https://grafana.github.io/helm-charts
-  version: 4.6.1
+  version: 4.6.2
 - name: alloy-mixin
   repository: https://charts.portefaix.xyz
   version: 0.3.2
-digest: sha256:55f00b0c3e9ef4bb69e5f734534dc8d141264947072d9ed60ea43732d06891b8
-generated: "2026-11-16T23:09:53.963476441Z"
+digest: sha256:fe04afc39faefae6752bf85068003e3250a21db6f9f3ed8e9a7f479f0cb028ff
+generated: "2026-11-29T18:00:30.366032282Z"
