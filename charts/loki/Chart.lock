@@ -1,6 +1,6 @@
 dependencies:
 - name: loki
   repository: https://grafana-community.github.io/helm-charts
-  version: 21.4.1
-digest: sha256:80a1ccee82d9e0bb86feb3b9d500d5086f80d4062515d6fa8d95e9958fd9a5d1
-generated: "2026-11-22T14:07:35.361513913Z"
+  version: 21.6.3
+digest: sha256:6379686b8ad82536715dfa56c52ad2e49a0971efd249c1ffe891c1ab44b6c0d2
+generated: "2026-11-30T19:39:00.688366944Z"
